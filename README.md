@@ -44,7 +44,7 @@ Data → Preprocessing → Analysis → Anomaly Detection → Forecasting → Vi
 ---
 
 ## 📂 Folder Structure
-
+```
 Climate-Trend-Analyzer/
 │
 ├── data/raw/
@@ -55,7 +55,7 @@ Climate-Trend-Analyzer/
 ├── main.py
 ├── generate_data.py
 └── README.md
-
+```
 ---
 
 ## ⚙️ Installation
